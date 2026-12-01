@@ -1,5 +1,4 @@
 import { buildWaLink, company, copy, socialLinks } from "../data/content";
-import { Icon } from "./Icons";
 
 export function Footer() {
   return (
